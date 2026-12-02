@@ -2,7 +2,7 @@
 
 Personal portfolio website built from scratch with React and TypeScript.
 
-Live → [shubhrato.vercel.app](https://shubhrato.in)
+Live → [shubhrato.in](https://shubhrato.in)
 
 ---
 
